@@ -1,0 +1,19 @@
+name: README check
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  basic-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify core files exist
+        run: |
+          test -f README.md
+          test -f notebooks/01_transform_data_for_silver.py
+          test -f notebooks/02_transform_data_for_gold.py
+          test -f sql/exploration_queries.sql

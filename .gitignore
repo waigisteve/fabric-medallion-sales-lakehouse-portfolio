@@ -1,0 +1,23 @@
+# Local environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Local data extracts
+*.zip
+*.csv
+*.parquet
+*.delta
+!data/sample/*.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Fabric exports/temp files
+*.log
+*.tmp
+.ipynb_checkpoints/
